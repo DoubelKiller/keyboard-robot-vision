@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="396" viewBox="0 0 1000 396">
+<title>Eight estimated targets for hello world in the robot base frame</title>
+<rect width="1000" height="396" rx="14" fill="#0b2032"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle" fill="#d3e2ec">
+<text x="66.00" y="37.00" font-size="22" fill="#8fcafa" font-weight="700" text-anchor="start">Before</text>
+<path d="M66 295.5h400" stroke="#294154"/>
+<text x="55.00" y="300.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">80</text>
+<path d="M66 245.5h400" stroke="#294154"/>
+<text x="55.00" y="250.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">100</text>
+<path d="M66 195.5h400" stroke="#294154"/>
+<text x="55.00" y="200.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">120</text>
+<path d="M66 145.5h400" stroke="#294154"/>
+<text x="55.00" y="150.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">140</text>
+<path d="M66 95.5h400" stroke="#294154"/>
+<text x="55.00" y="100.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">160</text>
+<path d="M66.0 58v250" stroke="#294154"/>
+<text x="66.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">60</text>
+<path d="M116.0 58v250" stroke="#294154"/>
+<text x="116.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">40</text>
+<path d="M166.0 58v250" stroke="#294154"/>
+<text x="166.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">20</text>
+<path d="M216.0 58v250" stroke="#294154"/>
+<text x="216.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">0</text>
+<path d="M266.0 58v250" stroke="#294154"/>
+<text x="266.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-20</text>
+<path d="M316.0 58v250" stroke="#294154"/>
+<text x="316.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-40</text>
+<path d="M366.0 58v250" stroke="#294154"/>
+<text x="366.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-60</text>
+<path d="M416.0 58v250" stroke="#294154"/>
+<text x="416.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-80</text>
+<path d="M466.0 58v250" stroke="#294154"/>
+<text x="466.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-100</text>
+<text x="266.00" y="371.00" font-size="15" fill="#b4cadb" font-weight="400" text-anchor="middle">Base Y (mm)</text>
+<text x="55.00" y="58.00" font-size="13" fill="#b4cadb" font-weight="400" text-anchor="end">X (mm)</text>
+<rect x="289.61" y="180.31" width="27" height="27" rx="6" fill="#fbbc73"/>
+<text x="303.11" y="198.81" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">H</text>
+<rect x="137.04" y="147.40" width="27" height="27" rx="6" fill="#8fcafa"/>
+<text x="150.54" y="165.90" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">E</text>
+<rect x="427.70" y="172.01" width="27" height="27" rx="6" fill="#8fcafa"/>
+<text x="441.20" y="190.51" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">L</text>
+<rect x="413.21" y="130.80" width="27" height="27" rx="6" fill="#8fcafa"/>
+<text x="426.71" y="149.30" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">O</text>
+<rect x="249.68" y="265.57" width="70" height="27" rx="6" fill="#8fcafa"/>
+<text x="284.68" y="284.07" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">SPACE</text>
+<rect x="91.01" y="150.17" width="27" height="27" rx="6" fill="#8fcafa"/>
+<text x="104.51" y="168.67" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">W</text>
+<rect x="183.07" y="144.63" width="27" height="27" rx="6" fill="#8fcafa"/>
+<text x="196.57" y="163.13" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">R</text>
+<rect x="151.53" y="188.61" width="27" height="27" rx="6" fill="#8fcafa"/>
+<text x="165.03" y="207.11" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">D</text>
+<text x="558.00" y="37.00" font-size="22" fill="#77e9c7" font-weight="700" text-anchor="start">After</text>
+<path d="M558 295.5h400" stroke="#294154"/>
+<text x="547.00" y="300.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">80</text>
+<path d="M558 245.5h400" stroke="#294154"/>
+<text x="547.00" y="250.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">100</text>
+<path d="M558 195.5h400" stroke="#294154"/>
+<text x="547.00" y="200.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">120</text>
+<path d="M558 145.5h400" stroke="#294154"/>
+<text x="547.00" y="150.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">140</text>
+<path d="M558 95.5h400" stroke="#294154"/>
+<text x="547.00" y="100.50" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="end">160</text>
+<path d="M558.0 58v250" stroke="#294154"/>
+<text x="558.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">60</text>
+<path d="M608.0 58v250" stroke="#294154"/>
+<text x="608.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">40</text>
+<path d="M658.0 58v250" stroke="#294154"/>
+<text x="658.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">20</text>
+<path d="M708.0 58v250" stroke="#294154"/>
+<text x="708.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">0</text>
+<path d="M758.0 58v250" stroke="#294154"/>
+<text x="758.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-20</text>
+<path d="M808.0 58v250" stroke="#294154"/>
+<text x="808.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-40</text>
+<path d="M858.0 58v250" stroke="#294154"/>
+<text x="858.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-60</text>
+<path d="M908.0 58v250" stroke="#294154"/>
+<text x="908.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-80</text>
+<path d="M958.0 58v250" stroke="#294154"/>
+<text x="958.00" y="334.00" font-size="14" fill="#b4cadb" font-weight="400" text-anchor="middle">-100</text>
+<text x="758.00" y="371.00" font-size="15" fill="#b4cadb" font-weight="400" text-anchor="middle">Base Y (mm)</text>
+<text x="547.00" y="58.00" font-size="13" fill="#b4cadb" font-weight="400" text-anchor="end">X (mm)</text>
+<circle cx="795.11" cy="193.81" r="13" fill="none" stroke="#8fcafa" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M795.11 180.81L796.00 157.02" stroke="#fbbc73" stroke-width="2"/>
+<text x="806.00" y="174.02" font-size="14" fill="#fbbc73" font-weight="700" text-anchor="start">20.32 mm</text>
+<rect x="782.50" y="129.52" width="27" height="27" rx="6" fill="#fbbc73"/>
+<text x="796.00" y="148.02" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">H</text>
+<rect x="629.81" y="97.14" width="27" height="27" rx="6" fill="#77e9c7"/>
+<text x="643.31" y="115.64" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">E</text>
+<rect x="920.55" y="120.75" width="27" height="27" rx="6" fill="#77e9c7"/>
+<text x="934.05" y="139.25" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">L</text>
+<rect x="905.92" y="79.59" width="27" height="27" rx="6" fill="#77e9c7"/>
+<text x="919.42" y="98.09" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">O</text>
+<rect x="742.86" y="214.85" width="70" height="27" rx="6" fill="#77e9c7"/>
+<text x="777.86" y="233.35" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">SPACE</text>
+<rect x="583.79" y="100.07" width="27" height="27" rx="6" fill="#77e9c7"/>
+<text x="597.29" y="118.57" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">W</text>
+<rect x="675.83" y="94.22" width="27" height="27" rx="6" fill="#77e9c7"/>
+<text x="689.33" y="112.72" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">R</text>
+<rect x="644.44" y="138.30" width="27" height="27" rx="6" fill="#77e9c7"/>
+<text x="657.94" y="156.80" font-size="14" fill="#0b2032" font-weight="700" text-anchor="middle">D</text>
+</g>
+</svg>
