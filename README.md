@@ -8,11 +8,13 @@ A four-joint arm had to type `hello world` with a stylus even when the keyboard 
 
 [Run the demo](#run-the-demo) · [Camera projection](keyboard.py) · [Kinematics](kinematics.py) · [Tests](test_replay.py)
 
-| Before | After a 20 mm shift |
+| [Before · original frame](examples/keyboard_before.png) | [After a 20 mm shift · original frame](examples/keyboard_after.png) |
 | --- | --- |
-| ![Wrist camera image of three visible letter rows before the keyboard moved](examples/keyboard_before.png) | ![The keyboard after the move, with most of the top letter row cropped](examples/keyboard_after.png) |
+| ![Camera view with 18 detected letters and inferred targets for L and space](examples/key-fit.jpg) | ![Twelve letters remain detectable. W, E, R and O are inferred at the top edge of the second frame.](examples/key-fit-shifted.jpg) |
 
-**Where did the E key go?** The top row almost disappears in the second photo. Five of the eleven characters in `hello world` come from that row. Instead of requiring every target to be visible, the planner fits a single keyboard grid to the letters it can read and uses that grid to infer the missing targets.
+**Where did the E key go?** Five of the eleven characters in `hello world` come from the top row. That row almost disappears in the second photo. The planner fits a single keyboard grid to the letters it can read and uses the grid to recover the missing targets.
+
+Teal brackets mark the OCR detections. Amber marks show typing targets inferred from the grid, with arrows for keys on the upper edge. Click either column heading for the full, unmarked photograph.
 
 ## What moved
 
@@ -47,6 +49,7 @@ make check
 - `make demo` prints the before and after coordinates of all eight targets and their displacement.
 - `python replay.py --image examples/keyboard_after.png` prints the four hover angles at each target for the second frame.
 - `make plot` regenerates the [coordinate plot](examples/targets.svg). Small differences between Tesseract versions can change the set of accepted letters.
+- `make overlay` rebuilds the two annotated views with [plot_detections.py](plot_detections.py), Inkscape and ImageMagick 7 (`magick`). The original 640 × 480 frames stay intact. The illustrations omit the bottom 90 pixels.
 
 The replay reads local files. It contains no motor driver, serial connection or live camera capture.
 
@@ -61,6 +64,8 @@ The replay reads local files. It contains no motor driver, serial connection or 
 
 [The test suite](test_replay.py) solves inverse kinematics for **36 synthetic points and two elbow configurations**. Forward kinematics must then recover all 72 target positions and tool orientations. It also checks unreachable inputs, invalid camera geometry, blank images, both recorded frames and the planned key poses. The photo test allows 1.5 mm around the measured translation for OCR variation. This is a software regression threshold.
 
+**Four synthetic keyboard poses.** A separate test projects known letters at different translations and rotations from −9° to +11°. It omits the top row and supplies one false H detection. The metric fit must reject that detection and recover all eight targets. The test injects ideal pixel coordinates at the OCR boundary. Its numerical tolerance applies only to the geometry. Testing OCR on new poses still requires fresh camera frames.
+
 ## Source and scope
 
-This is an offline extraction of [my handoff in the DTU group repository](https://github.com/terezeRafajova/34753-robotics-project-group3/commit/f9cf5630d39b56d07507b01045a1fe4bb4efb5c0). The photographs, calibration, vision, keyboard projection and kinematics are unchanged. The geometry checks and planner were separated from the hardware code. The comparison, tests and chart were added for this portfolio. The [team project](https://github.com/terezeRafajova/34753-robotics-project-group3) documents the physical system.
+This is an offline extraction of [my handoff in the DTU group repository](https://github.com/terezeRafajova/34753-robotics-project-group3/commit/f9cf5630d39b56d07507b01045a1fe4bb4efb5c0). The photographs, calibration, vision, keyboard projection and kinematics are unchanged. The geometry checks and planner were separated from the hardware code. The comparison, tests, chart and annotated views were added for this portfolio. The [team project](https://github.com/terezeRafajova/34753-robotics-project-group3) documents the physical system.
